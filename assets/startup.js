@@ -1,0 +1,1 @@
+window.addEventListener("load",function(){if(document.documentElement.dataset.appReady!=="true"){const e=document.getElementById("status");if(e){e.className="notice bad";e.textContent="Không tải được chương trình. Kiểm tra thư mục assets trên GitHub rồi nhấn Ctrl + F5. / App failed to load: check the assets folder.";}}});
